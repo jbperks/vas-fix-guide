@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "vas-fix-guide",
+  "version": "0.1.0",
+  "description": "Read your existing Vibe App Scanner website reports and draft a fix for the top finding. Does not start scans.",
+  "author": { "name": "Silex Dev", "url": "https://vibeappscanner.com/" },
+  "homepage": "https://vibeappscanner.com/",
+  "license": "LicenseRef-Silex-Dev",
+  "keywords": ["security", "reports", "mcp"]
+}

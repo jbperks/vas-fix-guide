@@ -1,0 +1,14 @@
+{
+  "name": "vas-fix-guide",
+  "version": "0.1.0",
+  "description": "Read an existing Vibe App Scanner website report and prioritize a fix.",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "devDependencies": { "@modelcontextprotocol/sdk": "1.32.2", "esbuild": "0.28.2" }
+}

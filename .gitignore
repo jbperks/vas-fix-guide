@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+*.local.json
+.env*
+!dist/
+!dist/server.mjs
+!dist/THIRD_PARTY_NOTICES.txt
