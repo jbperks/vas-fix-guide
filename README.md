@@ -45,6 +45,10 @@ For demo mode add the server to the CLI’s user `mcp-config.json`, using the JS
 
 The server sends only `GET /scans?limit=25` and `GET /scans/{uuid}/status` to `https://api.vibeappscanner.com`. It forwards the top finding and coverage summary to your client, not raw evidence or source code. Report URLs are normally reduced to origins except for the authenticated VAS report link. Credential-pattern redaction is best-effort; only connect a VAS account whose reports you may share with your AI provider. The model’s own data retention and billing settings still apply. There are no background tasks, telemetry, or file changes made by the server.
 
+## Directory listing
+
+[View this package on Glama](https://glama.ai/mcp/servers/jbperks/vas-fix-guide) for its indexed source, setup notes and evaluation status. This is the local Fix Guide package; the hosted Claude connector is a separate listing. Glama's hosted deployment and tool inspection are not configured for this package yet. You can try the synthetic report locally with `--demo` as described above, without an account or API key.
+
 ## Development
 
 Run `npm ci --ignore-scripts && npm test` in this package. The tests call the bundled server over stdio, check the exact outbound method and routes with a local mock, and exercise report coverage, redaction, locked reports and rejected scan calls. `test/client-smoke.mjs` exercises real client binaries for Cline and Copilot with a model stub bound to loopback and synthetic report data. It does not test the model’s own reasoning or contact VAS.
